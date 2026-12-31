@@ -52,7 +52,7 @@ AI-python/
     └── outputs/
 ```
 
-*Note: The structure above represents the planned documentation organization. Update it as folders and files are created.*
+*Note: The structure above represents the planned documentation organization.
 
 ## Practical Work
 
@@ -75,11 +75,3 @@ Each document covers a specific learning area to keep the repository organized a
 ## Progress Tracking
 
 This repository is continuously updated with new learning materials, practical exercises, technical documentation, and projects as I progress through my AI Engineering internship.
-
-## Author
-
-**Abdul Wahab Bari Shahid**
-
-AI Engineering Intern | Python | Machine Learning | DevOps
-
-GitHub: [@Wahabbari](https://github.com/Wahabbari)
